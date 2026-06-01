@@ -50,8 +50,7 @@ def get_current_track(token):
     if not item:
         return None
     title = item["name"]
-    artist = ", ".join(a["name"] for a in item["artists"])
-    return f"{artist} - {title}"
+    return title          # только название трека, без автора
 
 
 def make_last_name(track):
